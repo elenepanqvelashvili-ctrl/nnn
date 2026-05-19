@@ -1,0 +1,204 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:hsl(31, 66%, 93%);
+    font-family:Arial, sans-serif;
+    padding:40px;
+}
+
+.container{
+    width:1100px;
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:250px 250px 250px 250px;
+
+    gap:20px;
+}
+
+.card{
+    border-radius:20px;
+    padding:20px;
+}
+
+.card img{
+    width:100%;
+    margin-top:20px;
+}
+
+.card1{
+    background:hsl(31, 66%, 93%);
+}
+
+.card1 h2{
+    color:hsl(0, 0%, 7%);
+    font-size:34px;
+    line-height:1.2;
+}
+
+.card1 button{
+    margin-top:30px;
+    padding:12px 24px;
+    border:none;
+    border-radius:30px;
+    background:hsl(39, 100%, 71%);
+    color:hsl(0, 0%, 7%);
+    font-size:18px;
+}
+
+.card2{
+    background:hsl(256, 67%, 59%);
+    color:hsl(0, 0%, 100%);
+    text-align:center;
+
+    grid-column:2 / 4;
+}
+
+.card2 h1{
+    font-size:55px;
+    margin-top:40px;
+    line-height:1.1;
+}
+
+.stars{
+    margin-top:20px;
+    color:hsl(39, 100%, 71%);
+    font-size:30px;
+}
+
+.card2 p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.card3{
+    background:hsl(254, 88%, 90%);
+}
+
+.card3 h2{
+    color:hsl(0, 0%, 7%);
+    font-size:32px;
+    line-height:1.2;
+}
+
+.card3 p{
+    margin-top:20px;
+    color:hsl(0, 0%, 7%);
+    font-size:18px;
+    line-height:1.4;
+}
+
+.card4{
+    background:hsl(39, 100%, 71%);
+}
+
+.card4 h2{
+    color:hsl(0, 0%, 7%);
+    font-size:34px;
+    line-height:1.2;
+}
+
+.card5{
+    background:hsl(0, 0%, 100%);
+}
+
+.card5 h2{
+    margin-top:20px;
+    color:hsl(0, 0%, 7%);
+    font-size:32px;
+    line-height:1.2;
+}
+
+.card6{
+    background:hsl(39, 100%, 71%);
+}
+
+.card6 h2{
+    color:hsl(0, 0%, 7%);
+    font-size:32px;
+    line-height:1.2;
+}
+
+.card7{
+    background:hsl(0, 0%, 100%);
+}
+
+.card7 h1{
+    color:hsl(0, 0%, 7%);
+    font-size:60px;
+}
+
+.card7 p{
+    margin-top:10px;
+    color:hsl(0, 0%, 7%);
+    font-size:22px;
+}
+
+.card8{
+    background:hsl(256, 67%, 59%);
+    color:hsl(0, 0%, 100%);
+}
+
+.card8 h2{
+    margin-top:20px;
+    font-size:40px;
+    line-height:1.2;
+}
+
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .container{
+        width:100%;
+
+        grid-template-columns:1fr;
+    }
+
+    .card2{
+        grid-column:auto;
+        text-align:center;
+    }
+
+    .card2 h1{
+        font-size:40px;
+        margin-top:10px;
+    }
+
+    .card3 h2,
+    .card4 h2,
+    .card5 h2,
+    .card6 h2,
+    .card8 h2{
+        font-size:28px;
+    }
+
+    .card7 h1{
+        font-size:45px;
+    }
+
+    .card7 p{
+        font-size:18px;
+    }
+
+    .card8 h2{
+        font-size:32px;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .card img{
+        width:100%;
+    }
+
+}
